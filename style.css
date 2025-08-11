@@ -1,0 +1,30 @@
+body {
+    font-family: Arial, sans-serif;
+    margin:0;
+    padding: 0;
+    background-color: #cdffc3;
+}
+header{
+    background-color: #67ac0c;
+    color: #ffffff;
+    text-align: center;
+padding: 45px 20px;/* 45px em cima/baixo, 20px nas laterais*/
+font-size: 1em;/*tamanho do texto maior (opcional)*/
+}
+
+main{ 
+    widht: 80%;
+    margin: 30px auto;
+    background: hsl(98, 61%, 75%);
+    padding: 20px;
+    box-shadow: 0px 0px 10px rgba(O,O,O,O,1);
+}
+img{
+max-width: 25%;
+border-radius: 0px; /* Arredondar bordas*/
+display: block;
+margin: 0px auto ;
+    background-color: hsl (98, hsl(98, 61%, 75%));
+    float: left;
+    margin-right: 20px;
+}
